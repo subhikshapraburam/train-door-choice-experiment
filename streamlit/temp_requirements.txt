@@ -1,0 +1,4 @@
+gspread==6.2.1
+pandas==1.5.3
+Pillow==11.3.0
+protobuf==4.25.3
